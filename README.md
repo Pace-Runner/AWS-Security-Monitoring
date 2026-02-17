@@ -105,7 +105,7 @@ If the alarm might not be working as intended, test it by triggering the alarm m
 ![Manual alarm trigger - part 1](image-14.png)
 ![Manual alarm trigger - part 2](image-15.png)
 
-As you can see, the alarm was triggered correctly. This means there’s no issue with the alarm—it triggers SNS and sends an email.
+As you can see, the alarm was triggered correctly. This means there’s no issue with the alarm as it triggers SNS and sends an email.
 
 Lastly, in the metric conditions, you’ll see we made a silly mistake: we selected the statistic as "average" the first time, when it should have been "sum."
 
@@ -257,5 +257,6 @@ And as you can see everything now works an intended!
 
 
 Lastly just make sure to delete everything you created when you are done
+
 
 
