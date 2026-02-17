@@ -36,7 +36,7 @@ Set up CloudTrail to monitor and track events in your AWS account. This is essen
 
 - **Read**: Viewing or reading a resource
 - **Write**: Creating, deleting, updating, or retrieving a resource (accessing a secret counts as "write" because of its importance)
-- We excluded KMS and API events to cut down on noise.
+- We **excluded** KMS and API events to cut down on noise.
 
 > **Note:** CloudTrail monitors all supported activity for your entire AWS account—not just Secrets Manager. We also created an S3 bucket to store logs long-term (over 90 days).
 
@@ -257,3 +257,4 @@ And as you can see everything now works an intended!
 
 
 Lastly just make sure to delete everything you created when you are done
+
