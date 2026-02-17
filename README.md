@@ -1,7 +1,7 @@
 ---
 # AWS Security Monitoring Project
 
-Welcome! In this project, I’ll walk you through setting up a security monitoring system on AWS using CloudTrail, CloudWatch, and SNS. The goal is to show how AWS security and monitoring services work together— nd to end up with a working system that actually sends you email alerts.
+Welcome! In this project, I’ll walk you through setting up a security monitoring system on AWS using CloudTrail, CloudWatch, and SNS. The goal is to show how AWS security and monitoring services work together and to end up with a working system that actually sends you email alerts.
 
 ---
 
@@ -254,5 +254,6 @@ Now to reveal the secret to check if everything is working again
 And as you can see everything now works an intended!
 
 ![alt text](image-20.png)
+
 
 Lastly just make sure to delete everything you created when you are done
