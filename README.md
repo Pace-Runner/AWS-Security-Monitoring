@@ -86,9 +86,9 @@ Now, let’s test the whole thing by accessing our secret again and checking if 
 
 ## Troubleshooting
 
-After revealing the secret, I didn’t get an email. That means more troubleshooting is needed to find and fix the issue. (Hey, that’s real-world security for you!)
+After revealing the secret, I didn’t get an email. That means more troubleshooting is needed to find and fix the issue. All part of the process!
 
-After filtering for Secrets Manager events in CloudTrail Event History, you can see the event is recorded in the logs—so that’s not the problem.
+After filtering for Secrets Manager events in CloudTrail Event History, you can see the event is recorded in the logs, so that’s not the problem.
 
 ![CloudTrail event in logs](image-11.png)
 
@@ -257,4 +257,5 @@ And as you can see everything now works an intended!
 
 
 Lastly just make sure to delete everything you created when you are done
+
 
